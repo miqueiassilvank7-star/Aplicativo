@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'br.com.ultimosinal'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.ultimosinal'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
+
+def webAssetsDir = file('src/main/assets')
+tasks.register('copyWebAssets', Sync) {
+    from(rootProject.file('index.html'))
+    from(rootProject.file('styles.css'))
+    from(rootProject.file('app.js'))
+    from(rootProject.file('data')) { into 'data' }
+    into(webAssetsDir)
+}
+tasks.named('preBuild').configure { dependsOn 'copyWebAssets' }
