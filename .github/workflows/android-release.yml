@@ -39,12 +39,17 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@v7
+      - name: Download APK artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: ultimo-sinal-debug-apk
+          path: release-apk
       - name: Publish APK release
         uses: ncipollo/release-action@v1
         with:
           tag: build-${{ github.run_number }}
           name: Último Sinal · build ${{ github.run_number }}
           body: APK compilado a partir de ${{ github.sha }}.
-          artifacts: app/build/outputs/apk/debug/app-debug.apk
+          artifacts: release-apk/app-debug.apk
           artifactContentType: application/vnd.android.package-archive
           allowUpdates: false
