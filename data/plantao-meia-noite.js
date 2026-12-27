@@ -30,7 +30,7 @@ window.ULTIMO_SINAL_CASES.push({
       {when:'Ontem · 23:54',text:'Impressão de crachá temporário · terminal administrativo · solicitante ML.'},
       {when:'Ontem · 23:59',text:'Compra recusada · Farmácia Central · R$ 19,90. Tentativa sem vínculo com o hospital.',false:true}
     ]},
-    {id:'notas',name:'Notas',icon:'▤',locked:true,password:{value:'218',lockText:'Esta nota foi protegida depois de uma alteração na escala.',hint:'O Banco aponta o armário da cópia da escala. Use apenas os três algarismos.',success:'Rascunho: “A gravação que prova quem alterou a saída está no e-mail de auditoria. A senha é o sobrenome do sistema de câmera, seguido do número de letras do nome do setor onde a imagem foi salva.”'},records:[
+    {id:'notas',name:'Notas',icon:'▤',locked:true,password:{value:'0218',lockText:'Esta nota foi protegida depois de uma alteração na escala.',hint:'O Banco informa o armário 218. Complete com zero à esquerda para formar quatro algarismos.',success:'Rascunho: “A gravação que prova quem alterou a saída está no e-mail de auditoria. A senha é o sobrenome do sistema de câmera, seguido do número de letras do nome do setor onde a imagem foi salva.”'},records:[
       {when:'Rascunho · hoje 07:02',text:'A câmera não falhou: a gravação foi exportada antes de apagarem o registro local. Pedi ao suporte uma cópia.'},
       {when:'Rascunho · hoje 07:04',text:'A cópia está na pasta “Pediatria”. O sistema chama-se Olho de Vidro; use a palavra final do nome e conte as letras do setor.'}
     ]},

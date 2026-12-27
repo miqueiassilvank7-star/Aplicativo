@@ -11,13 +11,16 @@ window.ULTIMO_SINAL_CASES.push({
       {when:'Hoje · 08:46 · Elias',text:'Se eu não responder, não sigam a rota azul. O marcador de pedra clara mostra o desvio seguro.'},
       {when:'Hoje · 09:12 · Dário',text:'O mapa azul é oficial; Elias deve ter se confundido. Não quero que procurem perto do limite do parque.'},
       {when:'Hoje · 09:24 · Luma',text:'Dário chegou antes do resgate, mas disse que estava no estacionamento. O mapa do carro marca outra coisa.'},
-      {when:'Hoje · 10:11 · Elias',text:'Estou bem. Não chamem ninguém para a área de recuperação até verem os arquivos que deixei.'}
+      {when:'Hoje · 10:11 · Elias',text:'Estou bem. Não chamem ninguém para a área de recuperação até verem os arquivos que deixei.'},
+      {when:'Hoje · 10:19 · Elias',text:'Para a conta do equipamento, usei o nome do meu cachorro e o ano em que o adotei. Para o caderno, a data da primeira trilha do ano está no formato dia e mês.'}
     ]},
     {id:'fotos',name:'Fotos',icon:'▧',records:[
       {when:'Há 1 mês · trilha leste',text:'Foto de uma formação de pedra clara ao lado de uma placa: “Pedra da Lua”. Elias usa esse marco para indicar o caminho seguro.'},
       {when:'Hoje · 08:41 · marco 6',text:'A mochila está arrumada, com cantil cheio e caderno seco. A fivela foi aberta, não parece ter quebrado.'},
       {when:'Ontem · 17:16 · mapa impresso',text:'Uma rota azul foi desenhada por cima do mapa oficial. A linha atravessa o setor de recuperação ambiental.'},
-      {when:'Hoje · 09:07 · captura',text:'Mensagem de Dário: “Apaguei a rota antiga para evitar confusão”. O carimbo indica que a edição ocorreu antes da saída.'}
+      {when:'Hoje · 09:07 · captura',text:'Mensagem de Dário: “Apaguei a rota antiga para evitar confusão”. O carimbo indica que a edição ocorreu antes da saída.'},
+      {when:'Há 2 anos · abrigo municipal',text:'Foto de Elias com o cachorro Tuca. Na plaquinha da adoção está gravado: 2021.'},
+      {when:'08/06 · primeira trilha do ano',text:'Foto da placa de abertura da temporada, datada de 8 de junho.'}
     ]},
     {id:'ligacoes',name:'Ligações',icon:'◖',records:[
       {when:'Hoje · 08:52 · recebida',text:'Equipe de busca · 2 min. O último registro do rádio de Elias foi uma chamada curta, sem pedido de socorro.'},
@@ -26,16 +29,16 @@ window.ULTIMO_SINAL_CASES.push({
       {when:'Hoje · 10:15 · recebida',text:'Elias · 22 s. “Estou em segurança. A trilha oficial continua aberta. Leiam o material antes de virem atrás de mim.”'}
     ]},
     {id:'mapa',name:'Mapa',icon:'⌖',records:[{when:'Hoje · 08:39',text:'Localização do aparelho de Elias interrompida no marco 6. Um registro do rádio aparece perto da Pedra da Lua, fora da rota azul e dentro da trilha autorizada.'}],map:{label:'Marco 6 · Pedra da Lua'}},
-    {id:'banco',name:'Banco',icon:'＄',locked:true,password:{value:'pedradalua',lockText:'Comprovantes de campo bloqueados.',hint:'A foto do marco mostra o nome dado à formação de pedra clara. Una as três palavras.',success:'Reembolso de material · compra de tinta azul e placas removíveis · cartão da empresa de Dário. A senha das Notas é o número do marco onde a mochila ficou, escrito com dois algarismos.'},records:[
+    {id:'banco',name:'Banco',icon:'＄',locked:true,password:{value:'tuca21',lockText:'Comprovantes de campo bloqueados.',hint:'A mensagem explica a combinação; a foto da adoção mostra o nome do cachorro e o ano. Una Tuca e 2021.',success:'Reembolso de material · compra de tinta azul e placas removíveis · cartão da empresa de Dário. A senha das Notas é a data da primeira trilha do ano, em dia e mês.'},records:[
       {when:'Ontem · 17:42',text:'Compra aprovada · placas removíveis e tinta azul · cartão corporativo de Dário.'},
       {when:'Hoje · 06:32',text:'Pagamento ao transporte local · destino: acesso leste não autorizado · conta da empresa.'},
       {when:'Hoje · 08:56',text:'Compra recusada · lanterna de cabeça · cartão de Elias. A tentativa ocorreu depois que seu aparelho parou de transmitir.',false:true}
     ]},
-    {id:'notas',name:'Notas',icon:'▤',locked:true,password:{value:'06',lockText:'Caderno de campo protegido.',hint:'O Banco informa o marco onde a mochila foi encontrada. Digite dois algarismos.',success:'Nota: “O pacote com as coordenadas e a autorização do parque está na caixa de correio. A senha usa o nome do vento que costuma soprar do leste nesta serra, mais a quantidade de pontos cardeais.”'},records:[
+    {id:'notas',name:'Notas',icon:'▤',locked:true,password:{value:'0806',lockText:'Caderno de campo protegido.',hint:'A mensagem informa a ordem: dia e mês. A foto da placa traz a data 08/06; digite os quatro algarismos sem a barra.',success:'Nota: “O pacote com as coordenadas e a autorização do parque está na caixa de correio. A senha usa o nome do vento que costuma soprar do leste nesta serra, mais a quantidade de pontos cardeais.”'},records:[
       {when:'Rascunho · hoje 08:34',text:'Não desapareci por acidente. Deixei a mochila no marco e fui pela rota oficial para registrar o desvio sem conduzir o grupo à área protegida.'},
-      {when:'Rascunho · hoje 08:36',text:'A caixa do correio tem os documentos completos. O vento local é o minuano; o número de pontos cardeais é quatro.'}
+      {when:'Rascunho · hoje 08:36',text:'A caixa do correio tem os documentos completos. A senha usa o nome do vento local, minuano, seguido do número de pontos cardeais: quatro.'}
     ]},
-    {id:'email',name:'E-mail',icon:'＠',locked:true,password:{value:'minuano4',lockText:'Caixa de correio de campo protegida.',hint:'Nome do vento local citado na nota, seguido da quantidade de pontos cardeais.',success:'PROVA FINAL · O pacote de autorização do parque mostra que a rota azul de Dário atravessava uma zona em recuperação sem licença. O registro de edição do mapa veio da conta dele; as compras de tinta e placas combinaram com os marcadores falsos. Elias avisou a administração e saiu pela rota oficial para documentar o desvio com segurança. Reviravolta: ele não se perdeu; encenou o próprio sumiço para interromper o passeio antes que o grupo fosse conduzido à área proibida. Dário apresentou a versão de acidente para esconder a alteração que fez.'},records:[
+    {id:'email',name:'E-mail',icon:'＠',locked:true,password:{value:'minuano4',lockText:'Caixa de correio de campo protegida.',hint:'A nota informa as duas partes: nome do vento local, minuano, e quantidade de pontos cardeais, quatro.',success:'PROVA FINAL · O pacote de autorização do parque mostra que a rota azul de Dário atravessava uma zona em recuperação sem licença. O registro de edição do mapa veio da conta dele; as compras de tinta e placas combinaram com os marcadores falsos. Elias avisou a administração e saiu pela rota oficial para documentar o desvio com segurança. Reviravolta: ele não se perdeu; encenou o próprio sumiço para interromper o passeio antes que o grupo fosse conduzido à área proibida. Dário apresentou a versão de acidente para esconder a alteração que fez.'},records:[
       {when:'Hoje · 10:22 · Administração do parque',text:'Autorização, histórico do mapa e declaração do guia disponíveis após autenticação.'},
       {when:'Hoje · 10:23 · Elias',text:'Estou no posto leste com a equipe do parque. A rota oficial está sinalizada e o grupo foi avisado para permanecer nela.'}
     ]}

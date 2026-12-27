@@ -12,13 +12,14 @@ window.ULTIMO_SINAL_CASES.push({
       {when:'Hoje · 09:02 · Nanda',text:'Vi a conta. O texto parece copiado de mensagens antigas, mas tem uma frase que você nunca usa: “janela dourada” era seu projeto de faculdade.'},
       {when:'Hoje · 09:08 · Marina',text:'Só a equipe antiga recebeu o PDF daquele projeto. A conta falsa mandou uma cópia para um cliente ontem.'},
       {when:'Hoje · 09:40 · Beto',text:'A conta apagou as mensagens depois que perguntei qual câmera você usa. Fiz capturas com os horários.'},
-      {when:'Hoje · 10:12 · Marina',text:'Não acusem ninguém pelo apelido. Confiram quem baixou o arquivo original e quem tinha acesso ao e-mail da equipe.'}
+      {when:'Hoje · 10:12 · Marina',text:'Não acusem ninguém pelo apelido. Confiram quem baixou o arquivo original e quem tinha acesso ao e-mail da equipe.'},
+      {when:'Hoje · 10:24 · Marina',text:'A senha do banco combina o apelido que minha avó usava comigo e o número gravado na minha primeira lente.'}
     ]},
     {id:'fotos',name:'Fotos',icon:'▧',records:[
       {when:'Hoje · 08:13 · captura de tela',text:'Perfil @marina.alves_backup usa foto pública, mas o nome de usuário foi criado ontem e tem um sublinhado duplo.'},
-      {when:'Há 4 anos · projeto da faculdade',text:'Cartaz fotografado na antiga Rua do Ipê Roxo. Marina anotou no verso: “a rua do primeiro estúdio, onde a luz fica cor de amora no fim da tarde”.'},
       {when:'Hoje · 09:31 · captura de tela',text:'A mensagem falsa contém a frase “janela dourada”, idêntica ao título de uma página de um PDF antigo.'},
-      {when:'Hoje · 10:18 · falsa pista',text:'Uma captura sugere que Beto criou a conta, mas os metadados mostram que a imagem foi encaminhada por outra pessoa.',false:true}
+      {when:'Hoje · 10:18 · falsa pista',text:'Uma captura sugere que Beto criou a conta, mas os metadados mostram que a imagem foi encaminhada por outra pessoa.',false:true},
+      {when:'Há 6 anos · recibo guardado',text:'Recibo da primeira lente de Marina: lente 23 mm, comprada no primeiro mês de trabalho.'}
     ]},
     {id:'ligacoes',name:'Ligações',icon:'◖',records:[
       {when:'Hoje · 08:25 · recebida',text:'Nanda · 4 min. Nanda estava em aula quando o perfil foi criado e lembra que só três ex-integrantes receberam o PDF.'},
@@ -27,16 +28,16 @@ window.ULTIMO_SINAL_CASES.push({
       {when:'Hoje · 10:03 · perdida',text:'Rafa, ex-assistente · duas chamadas não retornadas.'}
     ]},
     {id:'mapa',name:'Mapa',icon:'⌖',records:[{when:'Hoje · 09:54',text:'A conexão da conta falsa apareceu perto do coworking onde a equipe antiga trabalhava. É uma localização aproximada, compartilhada por vários prédios.'}],map:{label:'Centro · localização aproximada'}},
-    {id:'banco',name:'Banco',icon:'＄',locked:true,password:{value:'iperoxo',lockText:'A área de comprovantes está protegida.',hint:'A foto antiga aponta para a rua do primeiro estúdio. Junte as palavras do nome da rua.',success:'Uma tentativa de cobrança foi vinculada a um cartão virtual recém-criado. O identificador termina em 6412. A senha das Notas é esse final de quatro algarismos.'},records:[
+    {id:'banco',name:'Banco',icon:'＄',locked:true,password:{value:'mimo23',lockText:'A área de comprovantes está protegida.',hint:'A conversa informa a fórmula; o recibo da primeira lente fornece o número. Una o apelido Mimo e 23.',success:'Uma tentativa de cobrança foi vinculada a um cartão virtual recém-criado. O identificador termina em 6412. A senha das Notas é esse final de quatro algarismos.'},records:[
       {when:'Hoje · 08:19',text:'Solicitação de pagamento · R$ 800,00 · não concluída · conta que se apresenta como Marina.'},
       {when:'Hoje · 08:31',text:'Cartão virtual criado · final 6412 · autenticação por dispositivo desconhecido.'},
-      {when:'Hoje · 08:37',text:'Compra recusada · papelaria · R$ 23,00. A tentativa veio de um cartão antigo de Marina e não se relaciona com o perfil falso.',false:true}
+      {when:'Hoje · 08:37',text:'Compra recusada · papelaria · R$ 31,00. A tentativa veio de um cartão antigo de Marina e não se relaciona com o perfil falso.',false:true}
     ]},
     {id:'notas',name:'Notas',icon:'▤',locked:true,password:{value:'6412',lockText:'Anotações de recuperação bloqueadas.',hint:'O Banco mostra os quatro últimos algarismos do cartão virtual.',success:'Rascunho de Marina: “Para abrir a exportação da conta, use a palavra que significa cópia e some o número de versões salvas. A pasta é do serviço Nuvem.”'},records:[
       {when:'Rascunho · hoje 10:01',text:'A exportação de segurança guardou o aparelho de origem, o e-mail de recuperação e as alterações do perfil.'},
       {when:'Rascunho · hoje 10:02',text:'A senha do arquivo é “cópia” em inglês, seguida do número de versões salvas na pasta: quatro.'}
     ]},
-    {id:'email',name:'E-mail',icon:'＠',locked:true,password:{value:'copy4',lockText:'Exportação de segurança protegida.',hint:'“Cópia” em inglês, mais o número de versões: quatro.',success:'PROVA FINAL · A exportação da plataforma liga @marina.alves_backup ao endereço rafa.suporte@antigo.exemplo e ao aparelho de Rafa, ex-assistente. O arquivo usado para copiar “janela dourada” foi baixado por essa mesma conta. Rafa tinha acesso ao PDF da equipe e enviou a falsa cobrança para desviar clientes antes de abrir um estúdio concorrente. Reviravolta: o local aproximado no mapa parecia apontar para Beto, mas a rede era compartilhada e o registro de origem identifica Rafa.'},records:[
+    {id:'email',name:'E-mail',icon:'＠',locked:true,password:{value:'copy4',lockText:'Exportação de segurança protegida.',hint:'A nota diz que “cópia” em inglês é seguida pelo número de versões da pasta. Use a palavra e a quantidade indicadas.',success:'PROVA FINAL · A exportação da plataforma liga @marina.alves_backup ao endereço rafa.suporte@antigo.exemplo e ao aparelho de Rafa, ex-assistente. O arquivo usado para copiar “janela dourada” foi baixado por essa mesma conta. Rafa tinha acesso ao PDF da equipe e enviou a falsa cobrança para desviar clientes antes de abrir um estúdio concorrente. Reviravolta: o local aproximado no mapa parecia apontar para Beto, mas a rede era compartilhada e o registro de origem identifica Rafa.'},records:[
       {when:'Hoje · 10:29 · Plataforma',text:'Relatório de autoria e recuperação disponível após autenticação.'},
       {when:'Hoje · 10:30 · Nanda',text:'Rafa administrava a conta antiga de suporte e conhecia os apelidos internos.'}
     ]}
