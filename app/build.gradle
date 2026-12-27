@@ -8,7 +8,7 @@ android {
         applicationId 'br.com.ultimosinal'
         minSdk 23
         targetSdk 35
-        versionCode 8
+        versionCode 9
         versionName '1.4.0'
     }
 
@@ -36,6 +36,10 @@ tasks.register('copyWebAssets', Sync) {
     from(rootProject.file('data')) {
         include '*.js'
         into 'data'
+    }
+    from(rootProject.file('fotos/compactadas')) {
+        include '*.jpg'
+        into 'fotos/compactadas'
     }
     into(webAssetsDir)
 }

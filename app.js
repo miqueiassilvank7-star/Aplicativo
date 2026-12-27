@@ -28,9 +28,9 @@ function appScreen(id){
   const unlocked=!!(state.unlocked[key]||state.progress[e.id]?.unlocked?.[id]);
   let records='';
   if(!app.locked||unlocked){
-    if(id==='fotos')records=`<div class="gallery">${app.records.map((r,i)=>`<button class="photo-card photo-${i%4}" data-photo="${i}" aria-label="Abrir imagem ${i+1}"><div class="photo-art">${e.gallery[i]}<span>${i+1}</span></div><div class="photo-caption"><div class="meta">${r.false?'POSSÍVEL PISTA FALSA · ':''}${esc(r.when)}</div><p>${esc(r.text)}</p></div></button>`).join('')}</div>`;
-    else if(id==='ligacoes')records=`<div class="call-list">${app.records.map(r=>`<article class="call-row ${r.false?'false':''}"><div class="call-avatar">${iconSvg('ligacoes')}</div><div class="call-copy"><div class="meta">${r.false?'POSSÍVEL PISTA FALSA · ':''}${esc(r.when.split('·').slice(-1)[0].trim())}</div><p>${esc(r.text)}</p><span class="call-date">${esc(r.when.split('·')[0].trim())}</span></div><span class="call-action">${iconSvg('ligacoes')}</span></article>`).join('')}</div>`;
-    else records=app.records.map(r=>`<article class="record ${r.false?'false':''}"><div class="meta">${r.false?'POSSÍVEL PISTA FALSA · ':''}${esc(r.when)}</div><p>${esc(r.text)}</p></article>`).join('');
+    if(id==='fotos')records=`<div class="gallery">${app.records.map((r,i)=>`<button class="photo-card photo-${i%4}" data-photo="${i}" aria-label="Abrir imagem ${i+1}"><div class="photo-art">${e.gallery[i]}</div><div class="photo-caption"><div class="meta">${esc(r.when)}</div><p>${esc(r.text)}</p></div></button>`).join('')}</div>`;
+    else if(id==='ligacoes')records=`<div class="call-list">${app.records.map(r=>`<article class="call-row ${r.false?'false':''}"><div class="call-avatar">${iconSvg('ligacoes')}</div><div class="call-copy"><div class="meta">${esc(r.when.split('·').slice(-1)[0].trim())}</div><p>${esc(r.text)}</p><span class="call-date">${esc(r.when.split('·')[0].trim())}</span></div><span class="call-action">${iconSvg('ligacoes')}</span></article>`).join('')}</div>`;
+    else records=app.records.map(r=>`<article class="record ${r.false?'false':''}"><div class="meta">${esc(r.when)}</div><p>${esc(r.text)}</p></article>`).join('');
   }
   const attempts=Number(state.progress[e.id]?.attempts?.[id]||0);
   const numericPassword=app.locked&&/^\d+$/.test(String(pass.value||''));
